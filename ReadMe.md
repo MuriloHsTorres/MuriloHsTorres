@@ -1,5 +1,5 @@
 # 👤 Sobre Mim:
-📚 Estudante<br>💼 Técnico em Análise e Desenvolvimento de Sistemas no Senai | 2024 - 2025 |<br>🔭 Busco por aprendizado a cada dia.<br>🌱 Iniciando Carreira.<br>🗣️ Disposto a desafios!
+📚 Estudante<br>💼 Técnico em Análise e Desenvolvimento de Sistemas no Senai | 2024 - 2025 |<br>🗣️ Disposto a desafios!
 
 
 ## 🌐 Redes Sociais:
